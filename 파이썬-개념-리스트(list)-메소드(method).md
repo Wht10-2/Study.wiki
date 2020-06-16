@@ -23,7 +23,7 @@
     - sort : 리스트의 요소를 오름(내림)차순 정렬
         - sort() or sort(reverse=False) : 오름차순, 작은 값부터 큰 값으로
         - sort(reverse=True) : 내림차순, 큰 값부터 작은 값으로
-        # sort 메소드와 달리 sorted 함수는 정렬된 새 리스트를 생성함 / sorted(list, reverse=True)
+        - sort 메소드와 달리 sorted 함수는 정렬된 새 리스트를 생성함 / sorted(list, reverse=True)
         
 - 참고 | 리스트가 비어 있는지 확인하기
     seq = []
